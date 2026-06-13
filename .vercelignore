@@ -1,0 +1,9 @@
+# Keep the Vercel deploy a pure static site — exclude DB/dev tooling.
+node_modules
+package.json
+package-lock.json
+lib
+scripts
+db
+docs
+.env.example
